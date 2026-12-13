@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>your vision 2027</title>
+<meta name="claude:search" content="a personal 2027 vision board styled like a paper vision binder with silver rings. seven goals with photos, a daily page with three small actions to tick off, a streak, a monthly plan for each goal, a log and goal editing. also called a vision binder or daily goal planner.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=IM+Fell+English:ital@0;1&family=DM+Mono&family=Cormorant+Garamond:ital@1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--p:#F4F3EF;--ink:#26262b;--ox:#6B1E1E;--hl:rgba(38,38,43,.2);--w0:#e4e6ee;--w1:#aeb6dc;--w2:#cfd2dc;--w3:#b9bccb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--w0:#1d2030;--w1:#3b4375;--w2:#2c2f3c;--w3:#34364a}}
+:root[data-theme=dark]{--w0:#1d2030;--w1:#3b4375;--w2:#2c2f3c;--w3:#34364a}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;color:var(--ink);font:17px/1.45 'IM Fell English',Georgia,serif;text-transform:lowercase;background:radial-gradient(60% 50% at 18% 12%,var(--w1),transparent 70%),radial-gradient(55% 55% at 88% 30%,var(--w2),transparent 70%),radial-gradient(70% 60% at 50% 100%,var(--w3),transparent 70%),var(--w0);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2'/><feColorMatrix values='0 0 0 0 .3 0 0 0 0 .3 0 0 0 0 .38 0 0 0 .45 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+button,input{font:inherit;color:inherit;text-transform:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ox);outline-offset:2px}
+.book{position:relative;display:flex;max-width:1100px;margin:24px auto;padding:0}
+.pg{flex:1;min-width:0;min-height:680px;background:var(--p);border:1px solid var(--hl);padding:40px 30px 32px}
+.pg.l{border-right:0;padding-right:46px}.pg.r{padding-left:46px}
+.rings{position:absolute;z-index:3;top:0;bottom:0;left:50%;width:50px;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:60px 0;pointer-events:none}
+.rg{width:48px;height:16px;border:3px solid #aeb0b8;border-radius:10px;background:linear-gradient(#fffa,#0001)}
+.pin{font-family:'Pinyon Script',cursive}
+.lab{font-family:'DM Mono',monospace;text-transform:uppercase;font-size:11px;letter-spacing:.08em}
+.it{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic}
+.hero{display:flex;justify-content:center;align-items:baseline;gap:.3em}.hero .pin{font-size:clamp(48px,9vw,74px);line-height:1}
+.yr{font-size:clamp(20px,4vw,30px);color:var(--ox)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
+.ph{position:relative;aspect-ratio:3/4;border:1px solid var(--hl);overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.ph img{width:100%;height:100%;object-fit:cover}
+.add{background:none;border:0;font-size:12px;color:var(--ox);padding:4px}
+.swp{position:absolute;right:3px;bottom:3px;font-size:9px;background:var(--p);border:0;padding:2px 4px}
+.emp{font-size:15px;opacity:.7;padding:6px}
+.gl{list-style:none;margin:0;padding:0}
+.gl li{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;border-top:1px solid var(--hl);padding:8px 0}
+.gl .pin{font-size:25px;line-height:1.1}.dl{font-size:15px}
+.pill{background:none;border:1px solid var(--ox);color:var(--ox);border-radius:99px;padding:4px 10px}
+.pan{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border:1px solid var(--hl);padding:8px;margin:0 0 12px}
+.pan input,.ed input{flex:1;min-width:140px;background:none;border:0;border-bottom:1px solid var(--ink);padding:4px 0}
+.pan button,.ed .lab{background:none;border:0;color:var(--ox);padding:4px}
+.nv{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px;padding-bottom:10px;border-bottom:1px solid var(--hl)}
+.nv button{background:none;border:0;padding:4px 6px}.nv .on{color:var(--ox);border-bottom:1px solid var(--ox)}
+.dt{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sm{background:none;border:0;font-size:16px;opacity:.75}.sm:disabled{opacity:.25;cursor:default}
+.cc{text-align:center}.big{font-size:84px;line-height:1}.wk{font-size:18px}
+.th{font-weight:400;margin:26px 0 12px;font-size:26px}.th .pin{font-size:46px}
+.card{display:block;position:relative;width:100%;text-align:left;background:none;border:1px solid var(--hl);padding:14px 16px;margin:0 0 10px}
+.card:disabled{cursor:default}.ct{display:block;font-size:19px}.card.dn .ct{opacity:.5;padding-right:70px}
+.cm{display:flex;gap:12px;align-items:baseline;margin-top:6px}.cm .pin{font-size:21px}
+.stamp{position:absolute;right:14px;top:50%;transform:translateY(-50%) rotate(-9deg);border:2px solid var(--ox);color:var(--ox);padding:2px 10px;font:500 14px 'DM Mono',monospace;letter-spacing:.14em}
+.dots{display:flex;gap:6px;margin:20px 0 8px;flex-wrap:wrap}.dots i{width:12px;height:12px;border-radius:50%;border:1px solid var(--ink)}.dots i.on{background:var(--ox);border-color:var(--ox)}
+h1.pin{font-weight:400;font-size:46px;line-height:1.1;margin:0 0 6px}
+.row{display:grid;grid-template-columns:minmax(80px,110px) 1fr;gap:12px;border-top:1px solid var(--hl);padding:12px 0 12px 8px}
+.row.cur{border-left:3px solid var(--ox);color:var(--ox)}.mo{font-style:italic}.ms{font-size:19px}.row ul{margin:6px 0 0;padding-left:18px}
+.led{margin-top:16px}
+.lg{border-top:1px solid var(--hl);padding:8px 0}.lg .lab{display:block;opacity:.65}
+.ed{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:1px solid var(--hl);padding:10px 0}
+.note{font-size:15px;color:var(--ox);margin-top:18px}
+@media(max-width:899px){.pg.l{display:none}.book{margin:0;padding:24px 8px}.pg{padding:36px 18px 28px;border:1px solid var(--hl)!important;min-height:600px}.rings{top:12px;bottom:auto;left:0;right:0;width:auto;transform:none;flex-direction:row;justify-content:space-around;padding:0 18%}.big{font-size:68px}.h1.pin{font-size:38px}}
+@media(min-width:900px){.po{display:none}}
+</style></head><body>
+<div class="book"><div class="rings"><i class="rg"></i><i class="rg"></i><i class="rg"></i></div><section class="pg l" id="L"></section><section class="pg r" id="R"></section></div>
+<input type="file" id="fi" accept="image/*" hidden>
+<script>
+const SK=['excel','canva','video editing','photography','copywriting','python','sql','public speaking','seo basics','git and github','ui design','personal finance'];
+const GK=[{k:'f',n:'10k followers on instagram',d:'2027-12'},{k:'c',n:'brand collabs and ambassador programs',d:'2027-08'},{k:'h',n:'get in shape and balance hormones',d:'2027-12'},{k:'s',n:'clear skin and long thick hair',d:'2027-12',x:'skin by august, hair by december'},{k:'l',n:'learn a new skill every month',d:'2027-12'},{k:'m',n:'earn some money',d:'2027-12'},{k:'i',n:'land an internship',d:'2027-08'}];
+const C={
+f:[['set up your profile and posting rhythm',['write a clear bio and niche line|15','plan seven skincare post ideas|25','post one reel or photo|30']],['grow reach with steady posting',['film and edit one short reel|30','reply to ten comments and follow ten peers|20','check insights and note your best post|10']],['build community and scale what works',['repeat your best format with a new angle|30','message three creators about a shout out|15','share one story asking a question|10']]],
+c:[['build your media kit and brand list',['list ten brands you truly use|20','draft a one page media kit|30','save each brand’s collab email|10']],['pitch brands and apply to programs',['send two tailored brand pitches|30','apply to one ambassador program|25','post an honest review of a product you use|30']],['follow up and close deals',['follow up on last week’s pitches|15','reply to every brand dm today|10','write your rates and what you offer|20']]],
+h:[['build the base routine',['keep your 10k steps today|30','stretch for ten minutes|10','book a check up to discuss hormones|15']],['add strength and better habits',['do twenty minutes of home strength moves|20','prep one balanced meal|25','log your sleep and water|5']],['stay steady and follow up',['do a short workout you enjoy|25','review your progress photos and notes|10','follow up with your doctor on advice|15']]],
+s:[['start a gentle skin and scalp routine',['do your morning and night skincare|10','patch test any new product first|10','massage your scalp for five minutes|5']],['stay consistent and track your skin',['take a weekly skin photo and note changes|10','stick to your routine without skipping|10','oil or wash hair as planned|20']],['focus on hair growth habits',['massage your scalp for ten minutes|10','take a monthly hair photo|5','book a dermatologist check on hair|15']]],
+m:[['list what you can offer',['list five skills people would pay for|20','check campus or online gigs|25','set up a simple price list|15']],['start earning small',['pitch one small paid task|25','finish one paid or practice job|30','track every rupee you earn|5']],['grow your income',['ask a past client for a referral|15','raise your rate on new work|10','review what earned the most|15']]],
+i:[['build resume and profiles',['draft your resume with real projects|30','clean up your github and linkedin|25','list fifteen target companies|20']],['apply and network',['apply to three internships|30','message a senior for a referral|15','tailor your resume for one role|25']],['prepare and land it',['practise two interview questions aloud|20','solve one coding problem|30','follow up on every application|15']]]};
+const pad=n=>String(n).padStart(2,'0'),K=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),P=s=>{const a=s.split('-');return new Date(+a[0],a[1]-1,+a[2])},add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x},ym=d=>d.getFullYear()*12+d.getMonth(),dy=s=>+s.slice(0,4)*12+ +s.slice(5,7)-1;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hs=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
+const mname=n=>new Date(Math.floor(n/12),n%12,1).toLocaleDateString('en',{month:'long',year:'numeric'});
+let S,ok=true,ui={v:'cover',o:0,sw:null};const mem={};
+const ld=k=>{try{return localStorage.getItem(k)}catch(e){ok=false;return mem[k]||null}};
+const sv=(k,v)=>{mem[k]=v;try{localStorage.setItem(k,v)}catch(e){ok=false}};
+try{localStorage.setItem('vbt','1');localStorage.removeItem('vbt')}catch(e){ok=false}
+function load(){try{S=JSON.parse(ld('vb27')||'null')}catch(e){S=null}
+if(!S||!S.g)S={g:GK.map((g,i)=>({id:i,k:g.k,n:g.n,d:g.d,x:g.x||'',start:2027*12,adv:0,easy:0,mdone:{}})),days:{},log:[],run:0,fin:null,ph:{}};
+try{const p=JSON.parse(ld('vb27p')||'null');if(p)S.ph=p}catch(e){}}
+function save(){const p=S.ph;sv('vb27',JSON.stringify(Object.assign({},S,{ph:{}})));sv('vb27p',JSON.stringify(p))}
+const lg=s=>{S.log.unshift({t:Date.now(),s});S.log.length=Math.min(S.log.length,400)};
+function plan(g){const n=Math.max(1,dy(g.d)-g.start+1),o=[];for(let i=0;i<n;i++){let p;if(g.k=='l'){const s=SK[(g.start+i)%12];p=['learn '+s,['watch a beginner lesson on '+s+'|25','practise '+s+' with one small task|30','write what you learned in '+s+'|10']]}else{const c=C[g.k]||C.f;p=c[Math.floor(i*c.length/n)]}o.push({m:p[0],a:p[1].map(x=>{const q=x.split('|');return{t:q[0],m:+q[1]}})})}return o}
+const cm=(g,n,d)=>Math.min(n-1,Math.max(0,ym(d)-g.start+(g.adv||0)));
+function fin(tk){const ks=Object.keys(S.days).filter(k=>k<tk&&!S.days[k].f).sort();
+for(const k of ks){const d=S.days[k],n=d.d.filter(Boolean).length;d.f=1;
+if(S.fin&&k!=K(add(P(S.fin),1))&&S.run>0){S.run=0;lg('streak reset to 0, a day had no record')}
+lg(k+': finished '+n+' of 3');if(n==3)S.run++;else if(S.run>0){S.run=0;lg('streak reset to 0, only '+n+' of 3 done on '+k)}S.fin=k}
+if(S.fin&&S.fin!=K(add(P(tk),-1))&&S.run>0){S.run=0;lg('streak reset to 0, a day had no record')}}
+function adapt(tk){const t=P(tk);for(const g of S.g){const pl=plan(g),mi=cm(g,pl.length,t),h=[];
+for(let i=1;i<=7;i++){const k=K(add(t,-i)),d=S.days[k];if(d)d.p.forEach((x,j)=>{if(x.g==g.id)h.push({k:k,dn:d.d[j]})})}
+const hh=h.filter(x=>!g.rec||x.k>g.rec),sk=hh.filter(x=>!x.dn).length;
+if(g.easy){const l=h.slice(0,3);if(l.length==3&&l.every(x=>x.dn)){g.easy=0;g.rec=K(add(t,-1));lg(g.n+': back to full actions, done 3 times in a row')}}
+else if(sk>=3){g.easy=1;lg(g.n+': switched to easy versions, skipped '+sk+' times in the last 7 days')}
+if((g.mdone[mi]||[]).length>=3&&mi<pl.length-1){g.adv=(g.adv||0)+1;lg(g.n+': finished this month’s actions early, moved to next month’s milestone')}}}
+function mkDay(tk){if(S.days[tk])return;fin(tk);adapt(tk);const now=P(tk),p=[];
+const c=S.g.slice().sort((a,b)=>{const x=a.last||'',y=b.last||'';return x<y?-1:x>y?1:hs(tk+a.id)-hs(tk+b.id)}).slice(0,3);
+for(const g of c){const pl=plan(g),mi=cm(g,pl.length,now),a=pl[mi].a,dn=g.mdone[mi]||[];let ai=(g.cnt||0)%3;
+for(let j=0;j<3;j++){const x=((g.cnt||0)+j)%3;if(!dn.includes(x)){ai=x;break}}
+g.cnt=(g.cnt||0)+1;g.last=tk;p.push({g:g.id,n:g.n,mi:mi,ai:ai,t:(g.easy?'5 minutes: ':'')+a[ai].t,m:g.easy?5:a[ai].m})}
+S.days[tk]={p:p,d:[0,0,0]};save()}
+function tg(i){const tk=K(new Date()),D=S.days[tk];if(!D||ui.o)return;D.d[i]=D.d[i]?0:1;const x=D.p[i],g=S.g.find(g=>g.id==x.g);
+if(g){const a=g.mdone[x.mi]||(g.mdone[x.mi]=[]),p=a.indexOf(x.ai);if(D.d[i]&&p<0)a.push(x.ai);if(!D.d[i]&&p>=0)a.splice(p,1)}
+lg((D.d[i]?'checked: ':'unchecked: ')+x.t);save();render()}
+const nav=()=>'<nav class="nv">'+[['cover','cover','po'],['today','today',''],['log','log',''],['edit','edit goals','']].map(a=>`<button class="lab ${a[2]}${ui.v==a[0]?' on':''}" data-a="nav" data-v="${a[0]}">${a[1]}</button>`).join('')+'</nav>';
+const pan=g=>`<div class="pan"><span class="it">photo for ${esc(g.n)}</span><button class="lab" data-a="up">upload</button><input class="lk" placeholder="or paste an image link"><button class="lab" data-a="lnk" data-i="${g.id}">use link</button></div>`;
+function cover(){let h='<div class="hero"><span class="pin">your</span><span class="yr">2027</span><span class="pin">vision</span></div><div class="grid">';
+h+=S.g.map(g=>{const p=S.ph[g.id];return `<div class="ph">${p?`<img src="${esc(p)}" alt=""><button class="swp lab" data-a="sw" data-i="${g.id}">swap photo</button>`:`<button class="add" data-a="sw" data-i="${g.id}">+ add photo</button>`}</div>`}).join('')+'<div class="ph emp it">yours to begin</div></div>';
+if(ui.sw!=null&&ui.v!='edit')h+=pan(S.g[ui.sw]);
+h+='<ol class="gl">'+S.g.map((g,i)=>`<li><span>${i+1}</span><div><span class="pin">${esc(g.n)}</span><br><span class="dl it">${mname(dy(g.d))}${g.x?', '+g.x:''}</span></div><button class="pill lab" data-a="nav" data-v="g${i}">view plan</button></li>`).join('')+'</ol>';return h}
+function today(){const tk=K(new Date()),d=add(P(tk),ui.o),D=S.days[K(d)],T=S.days[tk],fm=(x,o)=>x.toLocaleDateString('en',o);
+let h=`<div class="dt"><button class="sm it" data-a="o" data-o="${ui.o-1}">${fm(add(d,-1),{weekday:'short',day:'numeric'})}</button><div class="cc"><div class="big">${d.getDate()}</div><div class="wk it">${fm(d,{weekday:'long'})}, ${fm(d,{month:'long',year:'numeric'})}</div></div><button class="sm it" data-a="o" data-o="${ui.o+1}" ${ui.o>=1?'disabled':''}>${fm(add(d,1),{weekday:'short',day:'numeric'})}</button></div>`;
+h+=`<h2 class="th"><span class="pin">${ui.o?'that day’s':'today’s'}</span> 3 things</h2>`;
+h+=D?D.p.map((x,i)=>`<button class="card${D.d[i]?' dn':''}" data-a="tg" data-i="${i}" ${ui.o?'disabled':''}><span class="ct">${esc(x.t)}</span><span class="cm"><span class="lab">${x.m} min, ${i?'night':'morning'}</span><span class="pin">${esc(x.n)}</span></span>${D.d[i]?'<span class="stamp">DONE</span>':''}</button>`).join(''):`<p class="it">${ui.o>0?'tomorrow’s 3 things appear when the day starts.':'no record for this day.'}</p>`;
+let dots='';for(let i=13;i>=0;i--){const e=S.days[K(add(P(tk),-i))];dots+=`<i class="${e&&e.d.every(Boolean)?'on':''}"></i>`}
+const s=S.run+(T&&T.d.every(Boolean)?1:0);return h+`<div class="dots">${dots}</div><div class="lab">streak ${s} day${s==1?'':'s'}</div>`}
+function goalPg(i){const g=S.g[i],pl=plan(g),c=cm(g,pl.length,new Date());
+return `<h1 class="pin">${esc(g.n)}</h1><div class="lab">month ${c+1} of ${pl.length}</div><div class="led">`+pl.map((p,j)=>`<div class="row${j==c?' cur':''}"><div class="mo">${mname(g.start+j)}</div><div><div class="ms">${esc(p.m)}</div><ul>${p.a.map(a=>`<li>${esc(a.t)} <span class="lab">${a.m} min</span></li>`).join('')}</ul></div></div>`).join('')+'</div>'}
+const logPg=()=>'<h1 class="pin">log</h1>'+(S.log.length?S.log.map(x=>`<div class="lg"><span class="lab">${new Date(x.t).toLocaleString('en',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}</span>${esc(x.s)}</div>`).join(''):'<p class="it">nothing yet. every check, finished day and plan change lands here.</p>');
+const edPg=()=>'<h1 class="pin">edit goals</h1>'+S.g.map((g,i)=>`<div class="ed"><input data-n="${i}" value="${esc(g.n)}" aria-label="goal name"><input type="month" data-d="${i}" value="${g.d}" aria-label="deadline"><button class="lab" data-a="sw" data-i="${g.id}">swap photo</button></div>`).join('')+(ui.sw!=null&&ui.v=='edit'?pan(S.g[ui.sw]):'')+'<p><button class="pill lab" data-a="sv">save changes</button></p>';
+const L=document.getElementById('L'),R=document.getElementById('R'),FI=document.getElementById('fi');
+function render(){const w=innerWidth>=900,v=ui.v;let r;
+if(v=='cover')r=w?today():cover();else if(v=='today')r=today();else if(v=='log')r=logPg();else if(v=='edit')r=edPg();else r=goalPg(+v.slice(1));
+L.innerHTML=w?cover():'';R.innerHTML=nav()+r+(ok?'':'<p class="note it">progress won’t save in this preview. open the file in your browser to keep it.</p>')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=+b.dataset.i;
+if(a=='nav'){ui.v=b.dataset.v;ui.sw=null;ui.o=0}else if(a=='o')ui.o=+b.dataset.o;else if(a=='tg')return tg(i);
+else if(a=='sw')ui.sw=ui.sw===i?null:i;else if(a=='up'){FI.click();return}
+else if(a=='lnk'){const v=document.querySelector('.lk').value.trim();if(v){S.ph[i]=v;ui.sw=null;save()}}
+else if(a=='sv'){const now=new Date();S.g.forEach((g,i)=>{const n=document.querySelector(`[data-n="${i}"]`).value.trim()||g.n,d=document.querySelector(`[data-d="${i}"]`).value||g.d;
+if(n!=g.n||d!=g.d){lg(g.n+': now “'+n+'”, deadline '+d+'. plan rebuilt from today'+(n!=g.n?'. if this goal changed completely, ask me in chat to rewrite this goal’s milestones':''));g.n=n;g.d=d;g.start=Math.max(2027*12,ym(now));g.adv=0;g.mdone={}}});save();ui.v='cover'}
+render()});
+FI.onchange=()=>{const f=FI.files[0],g=ui.sw;if(!f||g==null)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,800/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);S.ph[g]=c.toDataURL('image/jpeg',.82);ui.sw=null;save();render()};im.src=r.result};r.readAsDataURL(f);FI.value=''};
+load();mkDay(K(new Date()));render();
+matchMedia('(min-width:900px)').addEventListener('change',render);
+setInterval(()=>{const t=K(new Date());if(!S.days[t]){mkDay(t);render()}},60000);
+</script></body></html>
